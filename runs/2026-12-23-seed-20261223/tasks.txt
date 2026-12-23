@@ -1,0 +1,21 @@
+# 10 of 89 Terminal-Bench 2.0 tasks, drawn by scripts/pick.py with seed 20261223
+# chess-best-move: medium, games, memory 2G
+# compile-compcert: medium, system-administration, memory 4G
+# configure-git-webserver: hard, system-administration, memory 2G
+# count-dataset-tokens: medium, model-training, memory 2G
+# dna-insert: medium, scientific-computing, memory 4G
+# pypi-server: medium, software-engineering, memory 2G
+# raman-fitting: medium, scientific-computing, memory 2G
+# regex-chess: hard, software-engineering, memory 2G
+# train-fasttext: hard, model-training, memory 4G
+# video-processing: hard, video-processing, memory 2G
+chess-best-move
+compile-compcert
+configure-git-webserver
+count-dataset-tokens
+dna-insert
+pypi-server
+raman-fitting
+regex-chess
+train-fasttext
+video-processing
